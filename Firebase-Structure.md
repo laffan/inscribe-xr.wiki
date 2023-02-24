@@ -5,6 +5,7 @@ A template of the data structure can be found in the firebase `/functions/index.
 - **workspace** : The workspace is the primary container for engagement with imported and created items. It contains imports, the editor and virtual space to keep track of everything.  Each workspace is responsible for the position of its items.
 - **notebook** : a notebook is a collection of documents and media. 
 - **document** : a document is a text file.
+- **import** : an import is any file imported through the dashboard and saved in the storage bucket.
 
 ```js
 const defaults = {
@@ -54,7 +55,6 @@ const defaults = {
   import: {
     type: "text",
     title: "title",
-    content: "Imported text ...",
   },
   user: {
     state: {},
