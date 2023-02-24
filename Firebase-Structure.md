@@ -1,4 +1,10 @@
-A template of the data structure can be found in the firebase `/functions/index.js` file, which writes the following to the user, scene, workspace, collection and document collections.
+A template of the data structure can be found in the firebase `/functions/index.js` file, which writes the following to the **user**, **scene**, **workspace**, **collection** and **document** collections.  These, roughly, are:
+
+- **user** : Contains anything directly related to the user. Player position, current scene, world prefs, logfiles, etc. 
+- **world** : Top-level container for 3D scene. Keeps track of preferred world mesh, HDR and workspace, plus some basic state options.
+- **workspace** : The workspace is the primary container for engagement with imported and created items. It contains imports, the editor and virtual space to keep track of everything.  Each workspace is responsible for the position of its items.
+- **notebook** : a notebook is a collection of documents and media.
+- **document** : a document is a text file.
 
 ```js
 const defaults = {
