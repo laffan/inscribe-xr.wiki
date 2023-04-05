@@ -1,1 +1,1 @@
-This is a custom sidebar.
+[Firestore Setup](firebase/Firestore-Structure.md)
