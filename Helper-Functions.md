@@ -1,28 +1,34 @@
-## Grab
+Grab
+----
+This builds off of the react-xr's <Interaction/> component and provides support for nested grabbing, limited axis grabbing and limited range grabbing.  It is the key to practically everything in here.
 
+### Nested Grabbing
 If it is nested with another <Grab> set isNested to true.
 
-To fix specific axes:
-fixed : {
-x: false,
-y: false,
-z: false
-}
+```jsx
+<Grab isNested={true}>...</Grab>
+```
 
-To set certain limits :
-limits : {
-x: [-10, 10],
-y: [-10, 10],
-z: [-10, 10]
-}
+### Fixed Axis Grabbing
+To fix the grab along a particular axis, pass in a "fixed" attribute with and object declaring the axis you would like fixed set to true. 
 
-also
+```jsx
+<Grab fixed={{ x: true, y: true }}>...</Grab>
+```
 
-grabStart
-grabActive
-grabEnd
+### Limited Range Grabbing
 
-All return the target group object
+Similarly, to fix the grabbing to a specific set of coordinates, pass in the upper and lower bounds of the grab.
+
+```jsx
+<Grab limits={{
+    x: [-10, 10],
+    y: [-10, 10],
+    z: [-10, 10]
+}}>...</Grab>
+```
+
+You can also use the `grabStart`, `grabActive` and `grabEnd` to trigger callbacks at different stages of the grab. Be aware the `grabActive` is fairly involved and can crash the site if not throttled properly.
 
 
 Transform Linker
