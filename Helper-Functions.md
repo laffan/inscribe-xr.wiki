@@ -1,4 +1,4 @@
-Grab
+Grab.js
 ====
 This builds off of the react-xr's <Interaction/> component and provides support for nested grabbing, limited axis grabbing and limited range grabbing.  It is the key to practically everything in here.
 
@@ -31,7 +31,7 @@ Similarly, to fix the grabbing to a specific set of coordinates, pass in the upp
 You can also use the `grabStart`, `grabActive` and `grabEnd` to trigger callbacks at different stages of the grab. Be aware the `grabActive` is fairly involved and can crash the site if not throttled properly.
 
 
-TransformLinker
+TransformLinker.js
 ================
 Tool to link two object positions with the option for mesh swapping.
 There is a control item that is tracked and triggers the movement 
@@ -50,7 +50,7 @@ multiplier to determine how they move relative to the control item.
 transformLink={{id: 'frontWallAngleLink', movementMultiplier: 15 }}
 ```
 
-TransformTracker
+TransformTracker.js
 =================
 Saves the position & rotation of items that include the transformTrack attribute, like so : 
 
@@ -62,7 +62,7 @@ Item position and rotation will now be saved and applied whenever the scene is l
 The scene is scanned whenever TransformTracker's `scanTransforms()` function is run.
 
 
-GroupSwap
+GroupSwap.js
 =================
 Tool to swap in different group visibility depending on position. 
 
