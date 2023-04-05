@@ -1,1 +1,1 @@
-[Firestore Setup 2](database/Firestore-Structure)
+[Firestore Setup 2](/database/firestore-structure)
