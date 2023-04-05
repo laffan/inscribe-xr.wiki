@@ -37,34 +37,30 @@ Tool to link two object positions with the option for mesh swapping.
 There is a control item that is tracked and triggers the movement 
 of however many other meshes have the same ID.
 
-To set up a control item add a `createLink` attribute like so:
+To set up a control item add a `transformLink` attribute like so:
 
 ```jsx
-<mesh createLink={{id: 'uniqueId', controller: true }} />
+transformLink={{id: 'frontWallAngleLink', controller: true }}
 ```
 
 The controlled items have a similar function that includes a 
 multiplier to determine how they move relative to the control item.
 
 ```jsx
-<mesh createLink={{id: 'uniqueId', movementMultiplier: 3 }} />
+transformLink={{id: 'frontWallAngleLink', movementMultiplier: 15 }}
 ```
 
 TransformTracker
 =================
-Saves the position & rotation of items just by adding the trackingKey attribute, like so : 
+Saves the position & rotation of items that include the transformTrack attribute, like so : 
 
 ```jsx
-<mesh trackingKey="uniqueId" /> 
+<mesh transformTrack={{ key: "uniqueName" }} /> 
 ```
 
 Item position and rotation will now be saved and applied whenever the scene is loaded. 
 The scene is scanned whenever TransformTracker's `scanTransforms()` function is run.
 
-Exports
-scanTransforms,
-saveTransforms,
-applyTransforms,
 
 GroupSwap
 =================
