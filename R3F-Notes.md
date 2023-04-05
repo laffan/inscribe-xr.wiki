@@ -16,7 +16,7 @@ Once you're inside the JSX, you will need to move the material reference from th
 
 becomes
 
-```
+```jsx
  <mesh geometry={nodes.surface.geometry} position={[0, 0.06, 0]} >
   <meshStandardMaterial map={materials.surfaceMat.map} />
 </mesh>
