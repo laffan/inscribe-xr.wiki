@@ -75,7 +75,7 @@ const defaults = {
 };
 ```
 
-# Storage
+## Storage
 
 If using Google Cloud storage, you will need to do these two things to get it running.
 
