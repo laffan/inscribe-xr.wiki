@@ -1,4 +1,4 @@
-- **[Database](database-overview)**
+### [Database](database-overview)
   - [Firebase Storage Setup](firebase-storage)
   - [Firebase Firestore Setup](firebase-firestore)
 - **Design**
