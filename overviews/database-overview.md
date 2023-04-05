@@ -1,1 +1,0 @@
-Inscribe is database agnostic, and it should be relatively easy to use with whatever DB you prefer. Version 1 is built on Firebase, which requires a bit of setup. The pages in this section describe that setup.
