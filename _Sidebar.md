@@ -1,9 +1,7 @@
-### [Database](database-overview)
-  - [Firebase Storage Setup](firebase-storage)
-  - [Firebase Firestore Setup](firebase-firestore)
-
-***
-
+#### [Database Overview](database-overview)
+  - Firebase
+    - [Storage Setup](firebase-storage)
+    - [Firestore Setup](firebase-firestore)
 - **Design**
   - [Skyboxes](skyboxes)
   - [Tools](tools)
