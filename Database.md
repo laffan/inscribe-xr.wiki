@@ -1,6 +1,10 @@
-Inscribe is database agnostic, and it should be relatively easy to use with whatever DB you prefer. Version 1 is built on Firebase, which requires a bit of setup. The pages in this section describe that setup.
+Inscribe is database agnostic, and it should be relatively easy to use with whatever DB you prefer. All db interaction happens inside `src/state-manager.js`.
 
-# Firestore
+# Firebase
+
+Version 1 is built on Firebase, which requires a bit of setup. The pages in this section describe that setup.
+
+## Firestore
 
 When a new user signs up, the following function is triggered.
 
