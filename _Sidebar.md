@@ -1,12 +1,12 @@
-[Database](database-overview)
+- **[Database](database-overview)**
   - [Firebase Storage Setup](firebase-storage)
   - [Firebase Firestore Setup](firebase-firestore)
-Design
+- **Design**
   - [Skyboxes](skyboxes)
   - [Tools](tools)
-Helpers
+- **Helpers**
   - [Grab](grab)
   - [Transform Linker](transform-linker)
   - [Transform Tracker](transform-tracker)
-R3F Notes
+- **R3F Notes**
   - [Stencils](stencils)
