@@ -1,3 +1,5 @@
+# Firestore Structure
+
 A template of the data structure can be found in the firebase `/functions/index.js` file, which writes the following to the **user**, **scene**, **workspace**, **notebook** and **document** collections.  These, roughly, are:
 
 - **user** : Contains anything directly related to the user. Player position, current scene, world prefs, logfiles, etc. 
