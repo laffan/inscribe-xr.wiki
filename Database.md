@@ -1,4 +1,6 @@
-## Firestore
+Inscribe is database agnostic, and it should be relatively easy to use with whatever DB you prefer. Version 1 is built on Firebase, which requires a bit of setup. The pages in this section describe that setup.
+
+# Firestore
 
 When a new user signs up, the following function is triggered.
 
@@ -69,7 +71,7 @@ const defaults = {
 };
 ```
 
-## Storage
+# Storage
 
 If using Google Cloud storage, you will need to do these two things to get it running.
 
