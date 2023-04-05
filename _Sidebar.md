@@ -1,5 +1,5 @@
-## Inscribe Wiki
-### [Database Overview](database-overview)
+## Database
+### [Overview](database-overview)
   - Firebase
     - [Storage Setup](firebase-storage)
     - [Firestore Setup](firebase-firestore)
