@@ -1,5 +1,5 @@
 Grab
-----
+====
 This builds off of the react-xr's <Interaction/> component and provides support for nested grabbing, limited axis grabbing and limited range grabbing.  It is the key to practically everything in here.
 
 ### Nested Grabbing
@@ -32,7 +32,7 @@ You can also use the `grabStart`, `grabActive` and `grabEnd` to trigger callback
 
 
 Transform Linker
--------------------
+================
 Tool to link two object positions with the option for mesh swapping.
 There is a control item that is tracked and triggers the movement 
 of however many other meshes have the same ID.
@@ -55,8 +55,8 @@ createLinks
 scanLinks
 
 
-## Transform Tracker
-
+Transform Tracker
+=================
 Saves the position & rotation of items just by adding the trackingKey attribute, like so : 
 
 ```jsx
@@ -70,3 +70,23 @@ Exports
 scanTransforms,
 saveTransforms,
 applyTransforms,
+
+GroupSwap
+=================
+Tool to swap in different group visibility depending on position. 
+
+Give the containing group a groupSwap attribute like so
+```
+ groupSwap={{bounds: [{ x: 0 }, { x: -5 }], debug: false}}
+```
+
+Then run `swapGroupVisibility(group)` on the group whenever you want to determine the appropriate group for that position. Also comes with a scanGroupSwaps() to run on scene initialization that runs through the entire scene and hides appropriate groups.
+
+### Naming Groups
+
+The script expects child groups to have a `name--#` format, that starts at index 1. So if you have a scene with a wall you want to slide that has three different stages, you would could name the children wall--1, wall--2 and wall--3. 
+
+#### 🚨 Gotchas
+
+- Blender flattens collection structure on export, so you will need to capture group names using parented empties instead of collections.
+- gltfjsx will also try and remove the grouping structure, so use the `--keepgroups` and `--keepnames` flags when generating jsx.
