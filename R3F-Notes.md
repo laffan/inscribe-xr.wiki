@@ -1,8 +1,8 @@
 ## Working with Stencils
 
-The jSX cranked out of the gltfjsx tool needs some massaging before it can work with stencils.
+Before you export, remember : **no spaces in material names. Use camelCase**.
 
-Actually, before you even export, know this : no spaces in material names. Use camelCase instead.
+The jsx produced by [gltfjsx](https://github.com/pmndrs/gltfjsx) needs some adjusting before it can work with stencils.
 
 Once you're inside the JSX, you will need to move the material reference from the mesh to a separate `<meshStandardMaterial/>` element. So
 
