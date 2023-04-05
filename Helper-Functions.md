@@ -31,7 +31,7 @@ Similarly, to fix the grabbing to a specific set of coordinates, pass in the upp
 You can also use the `grabStart`, `grabActive` and `grabEnd` to trigger callbacks at different stages of the grab. Be aware the `grabActive` is fairly involved and can crash the site if not throttled properly.
 
 
-Transform Linker
+TransformLinker
 ================
 Tool to link two object positions with the option for mesh swapping.
 There is a control item that is tracked and triggers the movement 
@@ -50,12 +50,7 @@ multiplier to determine how they move relative to the control item.
 <mesh createLink={{id: 'uniqueId', movementMultiplier: 3 }} />
 ```
 
-exports
-createLinks
-scanLinks
-
-
-Transform Tracker
+TransformTracker
 =================
 Saves the position & rotation of items just by adding the trackingKey attribute, like so : 
 
