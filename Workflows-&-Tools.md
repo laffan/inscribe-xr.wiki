@@ -6,3 +6,4 @@
 
 Use the HDRI-to-CubeMap tool to get Unreal HDRIs to a useful cubemap : https://github.com/matheowis/HDRI-to-CubeMap
 
+To speed along the texture baking and export process, I created small Blender plugin called [The Blender Belt](https://github.com/laffan/the-blender-belt).
